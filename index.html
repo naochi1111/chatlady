@@ -2,6 +2,8 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
+<!-- OpenAI Ads Pixel -->
+<script>!function(w,d,s,u){if(w.oaiq)return;var q=function(){q.q.push(arguments)};q.q=[];w.oaiq=q;var j=d.createElement(s);j.async=1;j.src=u;var f=d.getElementsByTagName(s)[0];f.parentNode.insertBefore(j,f);}(window,document,"script","https://bzrcdn.openai.com/sdk/oaiq.min.js");oaiq("init",{pixelId:"Tzu9vcpCv4ueKWBhtWZswv",debug:true});</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>おうちで会話のお仕事｜ノンアダルト在宅チャットレディ</title>
 <meta name="description" content="ライブ配信プロダクションGTMの、FANZAライブチャットノンアダルト在宅チャットレディ募集を紹介。報酬のしくみ、メリット、応募の流れ、応募条件をわかりやすくまとめました。">
@@ -350,6 +352,7 @@ footer dt{font-weight:700}footer dd{margin:0}
     </dl>
     <p>当サイトは求人元とは別の運営者による紹介サイトで、アフィリエイトプログラムを利用しています。掲載内容は2026年12月時点の公式サイト情報をもとにしています。最新の条件・規約は必ず応募先の公式ページでご確認ください。</p>
     <p>「FANZA」は各権利者の商標です。</p>
+    <p><strong>外部送信について</strong>：当サイトでは、広告の効果測定のため、OpenAI（ChatGPT広告の計測タグ）およびA8.net（株式会社ファンコミュニケーションズ）に、閲覧ページ・ボタンのクリック・ブラウザ情報などを送信しています。送信された情報の取り扱いは各社のプライバシーポリシーに従います。</p>
   </div>
 </footer>
 
@@ -383,6 +386,21 @@ footer dt{font-weight:700}footer dd{margin:0}
   document.getElementById("merits").innerHTML = merits.map(([k,t,d]) =>
     `<div class="merit"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">${ic[k]}</svg></div><h3>${t}</h3><p>${d}</p></div>`
   ).join("");
+
+  // OpenAI Ads：A8ボタンのクリックをコンバージョン計測（広告コード自体には触れない）
+  for (const box of document.querySelectorAll(".aff")) {
+    box.addEventListener("click", (e) => {
+      if (!e.target.closest("a")) return;
+      try {
+        oaiq(
+          "measure",
+          "custom",
+          { type: "custom" },
+          { custom_event_name: "affiliate_click" }
+        );
+      } catch (err) {}
+    });
+  }
 
   const sticky = document.getElementById("sticky");
   const hero = document.querySelector(".hero");

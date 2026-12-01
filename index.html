@@ -116,6 +116,17 @@ footer{font-size:13px;color:var(--sub);padding:28px 0 20px;line-height:1.7}
 footer dl{display:grid;grid-template-columns:7em minmax(0,1fr);gap:4px 10px;margin:0 0 14px}
 footer dt{font-weight:700}footer dd{margin:0}
 
+
+/* A8広告コードはそのまま、外側の.affで見た目だけ整える */
+.aff{max-width:420px;margin:0 auto}
+.aff a{display:flex;align-items:center;justify-content:center;width:100%;min-height:60px;padding:14px 44px 14px 20px;border-radius:99px;background:#ffd84d;color:#3a1f33;font:900 18px/1.3 "Zen Maru Gothic",sans-serif;text-decoration:none;text-align:center;box-shadow:0 5px 0 #d9a900,0 10px 24px rgba(0,0,0,.15);position:relative;transition:transform .15s}
+.aff a::after{content:"";position:absolute;right:20px;top:50%;width:10px;height:10px;border-top:3px solid currentColor;border-right:3px solid currentColor;transform:translateY(-50%) rotate(45deg)}
+.aff a:active{transform:translateY(3px);box-shadow:0 2px 0 #d9a900}
+.aff a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.aff img{position:absolute;width:1px;height:1px;opacity:0}
+@media (prefers-reduced-motion:no-preference){.aff.pulse{animation:pulse 2.4s ease-in-out infinite}}
+.sticky .aff a{min-height:52px;font-size:16px;padding-right:40px}
+
 /* sticky */
 .sticky{position:fixed;left:0;right:0;bottom:0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-top:1px solid var(--line);z-index:9;transform:translateY(110%);transition:transform .25s}
 .sticky.on{transform:none}
@@ -183,10 +194,10 @@ footer dt{font-weight:700}footer dd{margin:0}
     </svg>
 
     <div class="badges"><span>ノンアダルト</span><span>在宅OK</span><span>スマホでOK</span><span>24時間サポート</span></div>
-    <a class="cta pulse js-aff" href="https://px.a8.net/svt/ejp?a8mat=4BIGB0+AAX5QQ+2GRA+BYDTV" rel="sponsored noopener" target="_blank">
-      くわしい情報をみる
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg>
-    </a>
+    <div class="aff pulse"><!-- A8広告コード（改変なし） -->
+<a href="https://px.a8.net/svt/ejp?a8mat=4BIGB0+AAX5QQ+2GRA+C0IZM" rel="nofollow">在宅ノンアダルトチャットレディ募集中★</a>
+<img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4BIGB0+AAX5QQ+2GRA+C0IZM" alt="">
+</div>
     <p class="micro">※満18歳以上の女性（高校生不可）</p>
   </div>
 </header>
@@ -275,8 +286,10 @@ footer dt{font-weight:700}footer dd{margin:0}
       <li><span class="n">3</span><div><h3>応募フォームに入力</h3><p>名前・生年月日・連絡先と、身分証の画像をアップロード。</p></div></li>
       <li><span class="n">4</span><div><h3>環境を確認して登録完了</h3><p>通常1〜2時間ほどで登録完了。最短で翌日に報酬の振込も可能です。</p></div></li>
     </ol>
-    <a class="cta js-aff" href="https://px.a8.net/svt/ejp?a8mat=4BIGB0+AAX5QQ+2GRA+BYDTV" rel="sponsored noopener" target="_blank">くわしい情報をみる
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></a>
+    <div class="aff"><!-- A8広告コード（改変なし） -->
+<a href="https://px.a8.net/svt/ejp?a8mat=4BIGB0+AAX5QQ+2GRA+C0IZM" rel="nofollow">在宅ノンアダルトチャットレディ募集中★</a>
+<img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4BIGB0+AAX5QQ+2GRA+C0IZM" alt="">
+</div>
   </div>
 </section>
 
@@ -319,8 +332,10 @@ footer dt{font-weight:700}footer dd{margin:0}
   <div class="wrap">
     <h2>まずは気軽に<br>応募してみませんか？</h2>
     <p>応募・登録は無料。わからないことは24時間いつでも相談できます。</p>
-    <a class="cta pulse js-aff" href="https://px.a8.net/svt/ejp?a8mat=4BIGB0+AAX5QQ+2GRA+BYDTV" rel="sponsored noopener" target="_blank">くわしい情報をみる
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></a>
+    <div class="aff pulse"><!-- A8広告コード（改変なし） -->
+<a href="https://px.a8.net/svt/ejp?a8mat=4BIGB0+AAX5QQ+2GRA+C0IZM" rel="nofollow">在宅ノンアダルトチャットレディ募集中★</a>
+<img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4BIGB0+AAX5QQ+2GRA+C0IZM" alt="">
+</div>
     <p class="micro">※満18歳以上の女性（高校生不可）</p>
   </div>
 </section>
@@ -338,18 +353,13 @@ footer dt{font-weight:700}footer dd{margin:0}
   </div>
 </footer>
 
-<div class="sticky" id="sticky"><a class="cta js-aff" href="https://px.a8.net/svt/ejp?a8mat=4BIGB0+AAX5QQ+2GRA+BYDTV" rel="sponsored noopener" target="_blank">くわしい情報をみる</a></div>
+<div class="sticky" id="sticky"><div class="aff"><!-- A8広告コード（改変なし） -->
+<a href="https://px.a8.net/svt/ejp?a8mat=4BIGB0+AAX5QQ+2GRA+C0IZM" rel="nofollow">在宅ノンアダルトチャットレディ募集中★</a>
+<img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4BIGB0+AAX5QQ+2GRA+C0IZM" alt="">
+</div></div>
 
 <script>
 {
-  // ▼ アフィリエイトリンクをここに1か所だけ貼り付けてください
-  const AFFILIATE_URL = "https://px.a8.net/svt/ejp?a8mat=4BIGB0+AAX5QQ+2GRA+BYDTV";
-
-  for (const a of document.querySelectorAll(".js-aff")) {
-    a.href = AFFILIATE_URL;
-    if (AFFILIATE_URL !== "#") a.target = "_blank";
-  }
-
   const ic = {
     gift:'<path d="M4 11h16v9H4zM3 7h18v4H3zM12 7v13M12 7c-2-4-6-3-5 0M12 7c2-4 6-3 5 0"/>',
     yen:'<path d="M6 4l6 8 6-8M12 12v8M8 13h8M8 17h8"/>',
